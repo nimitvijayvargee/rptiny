@@ -1,0 +1,22 @@
+﻿Reference,Qty,Value,Footprint,Estimated Cost (USD),Notes
+"C1,C2",2,15p,Capacitor_SMD:C_0402_1005Metric,0.1,
+"C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C18,C19,C20",14,100n,Capacitor_SMD:C_0402_1005Metric,1,
+"C14,C15,C16,C17",4,1u,Capacitor_SMD:C_0402_1005Metric,5,Might be difficult in 0402!
+D1,1,SS14,Diode_SMD:D_SMA,0.5,
+D2,1,PWR,LED_SMD:LED_0402_1005Metric,0.3,
+J1,1,Header,Connector_PinSocket_2.54mm:PinSocket_2x06_P2.54mm_Vertical,0.8,
+J2,1,Debug,Connector_PinSocket_2.54mm:PinSocket_2x02_P2.54mm_Vertical,0.8,
+J3,1,USB_C_Receptacle_USB2.0_14P,ScottoKeebs_Components:USB_C_HRO_TYPE-C-31-M-12,6,
+L1,1,2.2u,Inductor_SMD:L_Sunlord_SWPA3015S,2,
+"R1,R4",2,10k,Resistor_SMD:R_0402_1005Metric,0.2,
+"R2,R3",2,27,Resistor_SMD:R_0402_1005Metric,0.2,
+"R5,R6",2,5.1k,Resistor_SMD:R_0402_1005Metric,0.2,
+R7,1,100,Resistor_SMD:R_0402_1005Metric,0.2,
+SW1,1,BOOTSEL,Button_Switch_SMD:SW_SPST_B3U-1000P,0.5,Same component as below!
+SW2,1,RESET,Button_Switch_SMD:SW_SPST_B3U-1000P,0.5,Same component as above!
+U1,1,RP2040,Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm,1.5,
+U2,1,W25Q128JVP,Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm,3,
+U3,1,TPS63001,Package_SON:Texas_DRC0010J_ThermalVias,3,
+Y1,1,ABM8-272-T3,stuff:XTAL_ABM8-272-T3,3,
+PCB,1,,,15,"May vary based on colour choice, finish, and other settings!"
+,,,TOTAL,43.8,
